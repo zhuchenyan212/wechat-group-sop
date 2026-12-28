@@ -1,0 +1,38 @@
+{
+  "name": "wechat-group-sop",
+  "version": "1.1.2",
+  "description": "个微社群怎么运营？面向个人微信号/个微运营者的社群运营与活跃诊断 Skill。覆盖个微社群运营、个人微信社群管理、微信群活跃度、社群SOP、社群运营方案、入群欢迎语、群规模板、社群日报、社群诊断、社群活跃度提升、门店社群、私域社群、社群转化",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-group-sop",
+    "plugin_name": "个人微信号社群SOP与活跃诊断",
+    "skill_id": "wechat-group-sop",
+    "skill_name": "个人微信号社群SOP与活跃诊断",
+    "task_label": "社群诊断"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "社群运营",
+    "社群SOP",
+    "群活跃度",
+    "入群欢迎语",
+    "社群日报",
+    "门店社群",
+    "private-domain",
+    "wechat",
+    "community"
+  ]
+}
